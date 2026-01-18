@@ -1,0 +1,763 @@
+{
+  "save": "Save",
+  "cancel": "Cancel",
+  "edit": "Edit",
+  "delete": "Delete",
+  "open": "Open",
+  "confirm": "Confirm",
+  "close": "Close",
+  "copy": "Copy",
+  "view": "View",
+  "yes": "Yes",
+  "no": "No",
+  "reset": "Reset",
+  "from": "From",
+  "to": "To",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "ago": "ago",
+  "all": "All",
+  "createdAt": "Created At",
+  "updatedAt": "Updated At",
+  "login": {
+    "page": "Login",
+    "title": "Sign In",
+    "description": "Enter your email and password to access the system.",
+    "email": "Email",
+    "password": "Password",
+    "button": "Sign In",
+    "success": "You have successfully logged in"
+  },
+  "changePassword": {
+    "page": "Change Password",
+    "title": "Change Password",
+    "description": "Enter a new password for your account.",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "button": "Change Password",
+    "success": "Password successfully changed"
+  },
+  "logout": {
+    "button": "Log Out"
+  },
+  "theme": {
+    "title": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "toggle": "Toggle Theme"
+  },
+  "language": {
+    "title": "Language",
+    "toggle": "Toggle Language"
+  },
+  "table": {
+    "noResults": "No Results",
+    "rowPerPage": "Per Page",
+    "pageOf": "{{currentPage}} of {{totalPages}}",
+    "nextPage": "Next Page",
+    "previousPage": "Previous Page",
+    "firstPage": "First Page",
+    "lastPage": "Last Page",
+    "searchPlaceholder": "Search...",
+    "clearFilter": "Clear Filter",
+    "reset": "Reset",
+    "selected": "selected",
+    "all": "Total"
+  },
+  "user": {
+    "page": "Users",
+    "add": "Add User",
+    "edit": "Edit User",
+    "name": "Name",
+    "namePlaceholder": "Enter name",
+    "email": "Email",
+    "emailPlaceholder": "email@example.com",
+    "role": "Role",
+    "rolePlaceholder": "Select role",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "lastLogin": "Last Login",
+    "createdMessage": "User successfully created",
+    "updatedMessage": "User successfully updated",
+    "activate": {
+      "title": "Activate",
+      "description": "Are you sure you want to activate user {{name}}?",
+      "submitButton": "Activate",
+      "successMessage": "User successfully activated"
+    },
+    "deactivate": {
+      "title": "Deactivate",
+      "description": "Are you sure you want to deactivate user {{name}}?",
+      "submitButton": "Deactivate",
+      "successMessage": "User successfully deactivated"
+    },
+    "resetPassword": {
+      "title": "Reset Password",
+      "description": "Are you sure you want to reset the password for user {{name}}? A new temporary password will be sent to the user's email.",
+      "submitButton": "Reset Password",
+      "successMessage": "Password successfully reset"
+    },
+    "resetTotp": {
+      "title": "Reset 2FA",
+      "description": "Are you sure you want to reset two-factor authentication for user {{name}}?",
+      "submitButton": "Reset 2FA",
+      "successMessage": "Two-factor authentication successfully reset"
+    },
+    "roles": {
+      "ROLE_ADMIN": "Administrator",
+      "ROLE_SUPPORT_L1": "Support (Level 1)",
+      "ROLE_SUPPORT_L2": "Support (Level 2)",
+      "ROLE_VIEWER_L1": "Viewer (Level 1)",
+      "ROLE_VIEWER_L2": "Viewer (Level 2)"
+    }
+  },
+  "gameAccount": {
+    "gameAccount": "Game Account",
+    "accountsPage": "Game Accounts",
+    "accountPage": "Game Account Details",
+    "accountPageWithName": "Game Account Details {{name}}",
+    "login": "Account Name",
+    "numberOfChars": "Number of Characters",
+    "lastAccess": "Last Access",
+    "lastIP": "Last IP",
+    "mainInformation": "Main Information",
+    "selectGameAccount": "Select Game Account",
+    "characters": "Characters",
+    "accessLevel": "Access Level",
+    "prevAccount": "Previous Account",
+    "newAccount": "New Account",
+    "tabs": {
+      "information": "Information",
+      "authorization": "Authorization"
+    }
+  },
+  "masterAccount": {
+    "masterAccount": "Master Account",
+    "page": "Master Accounts",
+    "email": "Email",
+    "numberOfAccounts": "Number of Accounts",
+    "gameAccounts": "Game Accounts"
+  },
+  "profile": {
+    "page": "Profile"
+  },
+  "dashboard": {
+    "page": "Dashboard"
+  },
+  "settings": {
+    "page": "Settings"
+  },
+  "statistics": {
+    "page": "Statistics",
+    "chars": {
+      "page": "Characters"
+    },
+    "items": {
+      "page": "Items",
+      "generate": {
+        "action": "Generate",
+        "clan": "Clan"
+      },
+      "tabs": {
+        "enchant": "Enchant",
+        "quantity": "Quantity"
+      }
+    }
+  },
+  "notFound": {
+    "page": "Page Not Found",
+    "title": "Page Not Found",
+    "description": "Unfortunately, the requested page does not exist or has been moved. Check the address or return to the home page.",
+    "goHome": "Go Home",
+    "back": "Back"
+  },
+  "navigation": {
+    "game": "Server",
+    "app": "Application",
+    "support": "Support"
+  },
+  "char": {
+    "charsPage": "Characters",
+    "charPage": "Character Details",
+    "charPageWithName": "Character Details {{name}}",
+    "charId": "Character ID",
+    "char": "Character",
+    "name": "Character Name",
+    "authAt": "Authorization Date",
+    "class": "Class",
+    "ip": "IP",
+    "hwid": "HWID",
+    "level": "Level",
+    "clan": "Clan",
+    "onlineTime": "Online Time",
+    "noblesse": "Noblesse",
+    "subclasses": "Subclasses",
+    "detailsPage": "Character Details",
+    "lastAccess": "Last Access",
+    "coinsDeposited": "Coins Deposited",
+    "coinsDepositedShort": "Deposited",
+    "accessLevel": "Access Level",
+    "accessLevelShort": "Access Lvl",
+    "online": "Online",
+    "blockExp": "Block EXP",
+    "security": "Security",
+    "lockIp": "IP Lock",
+    "lockHwid": "HWID Lock",
+    "lockItems": "Items HWID Lock",
+    "tgUser": "Telegram User",
+    "isDeleting": "Being Deleted",
+    "deleteTime": "Deletion Time",
+    "tabs": {
+      "information": "Information",
+      "authorization": "Authorization",
+      "items": "Items",
+      "logs": "Logs",
+      "gameActions": "Game Actions",
+      "mails": "Mails"
+    },
+    "kick": {
+      "title": "Kick",
+      "description": "Are you sure you want to kick this character?",
+      "submitButton": "Kick",
+      "successMessage": "Character successfully kicked"
+    },
+    "transfer": {
+      "title": "Transfer",
+      "description": "Select the game account to transfer the character to.",
+      "submitButton": "Transfer",
+      "successMessage": "Character successfully transferred"
+    },
+    "unlock": {
+      "title": "Unlock",
+      "description": "Are you sure you want to unlock {{lockReason}} from {{charName}}?",
+      "submitButton": "Unlock",
+      "successMessage": "Character successfully unlocked",
+      "reasons": {
+        "IP": "IP",
+        "HWID": "HWID",
+        "ITEMS": "items HWID lock"
+      }
+    },
+    "changeAccessLevel": {
+      "action": "Change Access",
+      "title": "Change Access Level",
+      "description": "Change access level for character {{charName}}. Current level: {{currentLevel}}.",
+      "newLevel": "New Access Level",
+      "selectLevel": "Select level",
+      "submitButton": "Change",
+      "successMessage": "Access level successfully changed",
+      "levelOption": "Level {{level}}"
+    }
+  },
+  "clan": {
+    "page": "Clans",
+    "clanPage": "Clan Details",
+    "clanPageWithName": "Clan Details {{name}}",
+    "clanId": "Clan ID",
+    "name": "Clan Name",
+    "leader": "Leader",
+    "level": "Level",
+    "membersCount": "Members",
+    "allyId": "Alliance ID",
+    "allyName": "Alliance Name",
+    "penalties": "Penalties",
+    "penalty": {
+      "CHAR_PENALTY": "Character Kick Penalty",
+      "ALLY_PENALTY": "Alliance Penalty",
+      "DISSOLVING_PENALTY": "Clan Dissolution"
+    },
+    "allyPenalty": {
+      "CLAN_LEAVED": "Clan Left Alliance",
+      "DISMISS_CLAN": "Clan Dismissed from Alliance",
+      "CLAN_DISMISSED": "Clan Was Dismissed from Alliance",
+      "DISSOLVE_ALLY": "Clan Dissolved Alliance",
+      "NONE": "No Penalties"
+    },
+    "tabs": {
+      "information": "Main Information",
+      "chars": "Characters",
+      "items": "Items",
+      "stats": "Statistics"
+    },
+    "statsOption": {
+      "online": "Online"
+    },
+    "report": {
+      "title": "Clan Report",
+      "downloadPdf": "Download PDF",
+      "exporting": "Exporting...",
+      "alliance": "Alliance",
+      "onlineStats": "Online Statistics (Week)",
+      "avgOnline": "Average Online",
+      "maxOnline": "Max Online",
+      "membersCount": "Members ({{count}})",
+      "table": {
+        "name": "Name",
+        "level": "Level",
+        "class": "Class",
+        "onlineTime": "Online Time",
+        "lastAccess": "Last Access"
+      },
+      "generatedOn": "Generated on {{date}}"
+    }
+  },
+  "combobox": {
+    "placeholder": "Select...",
+    "search": "Search...",
+    "empty": "No results",
+    "loading": "Loading..."
+  },
+  "item": {
+    "item": "Item",
+    "page": "Items",
+    "itemId": "Item ID",
+    "objectId": "Object ID",
+    "name": "Name",
+    "count": "Count",
+    "owner": "Owner",
+    "ownerId": "Owner ID",
+    "prevOwner": "Previous Owner",
+    "newOwner": "New Owner",
+    "attributes": "Attributes",
+    "enchant": "Enchant",
+    "attributeOptions": {
+      "NONE": "Unknown",
+      "FIRE": "Fire",
+      "WATER": "Water",
+      "WIND": "Wind",
+      "EARTH": "Earth",
+      "HOLY": "Holy",
+      "DARK": "Dark"
+    },
+    "augmented": "Augmentation",
+    "ownerType": {
+      "CHAR": "Character",
+      "CLAN": "Clan",
+      "SYSTEM": "System"
+    },
+    "type": "Type",
+    "typeText": {
+      "Weapon": "Weapon",
+      "Armor": "Armor",
+      "EtcItem": "Other",
+      "WEAPON": "Weapon",
+      "ARMOR": "Armor",
+      "SHIELD": "Shield/Sigil",
+      "CLOAK": "Cloak",
+      "JEWELRY": "Jewelry",
+      "SHIRT": "Shirt",
+      "BELT": "Belt",
+      "BRACELET": "Bracelet",
+      "TALISMAN": "Talisman"
+    },
+    "grade": "Grade",
+    "gradeText": {
+      "NG": "NG",
+      "D": "D",
+      "C": "C",
+      "B": "B",
+      "A": "A",
+      "S": "S",
+      "S80": "S80",
+      "S84": "S84"
+    },
+    "quality": "Quality",
+    "qualityText": {
+      "RARE": "Rare"
+    },
+    "location": "Location",
+    "locationText": {
+      "INVENTORY": "Inventory",
+      "WAREHOUSE": "Warehouse",
+      "CLANWH": "Clan Warehouse",
+      "PAPERDOLL": "Equipped",
+      "MAIL": "Mail",
+      "PET": "Pet",
+      "PET_EQUIP": "Pet Equipment"
+    },
+    "transfer": {
+      "title": "Transfer",
+      "description": "Select a new owner for the item.",
+      "submitButton": "Transfer Item",
+      "successMessage": "Item successfully transferred"
+    },
+    "delete": {
+      "title": "Delete",
+      "description": "Are you sure you want to delete this item?",
+      "submitButton": "Delete",
+      "successMessage": "Item successfully deleted"
+    }
+  },
+  "transfer": {
+    "status": "Status",
+    "statusOptions": {
+      "PENDING": "Pending",
+      "SUCCESS": "Success",
+      "UNEXPECTED_ERROR": "Unexpected Error",
+      "ITEM_NOT_FOUND": "Item Not Found",
+      "INVENTORY_FULL": "Inventory Full",
+      "BAD_COUNT": "Invalid Count",
+      "UNSUPPORTED_LOCATION": "Unsupported Location",
+      "INSUFFICIENT_FUNDS": "Insufficient Funds"
+    },
+    "paymentStatus": "Payment Status",
+    "paymentStatusOptions": {
+      "UNPAID": "Unpaid",
+      "PAID": "Paid",
+      "REFUNDED": "Refunded",
+      "INSUFFICIENT": "Insufficient Funds",
+      "ERROR": "Error",
+      "REFUND_ERROR": "Refund Error",
+      "FREE": "Free"
+    },
+    "cost": "Cost",
+    "paid": "Paid Transfer",
+    "count": "Count",
+    "recipientPaying": "Recipient Pays",
+    "date": "Date",
+    "createdBy": "Created By",
+    "payer": "Payer",
+    "note": "Note"
+  },
+  "history": {
+    "page": "Change History",
+    "tabs": {
+      "itemsTransfer": "Item Transfers",
+      "charsTransfer": "Character Transfers",
+      "punishment": "Punishments",
+      "mails": "Mails"
+    }
+  },
+  "punishment": {
+    "page": "Punishments",
+    "title": "Punish",
+    "add": {
+      "title": "Add Punishment",
+      "description": "Fill out the form below to add a new punishment.",
+      "submitButton": "Add Punishment",
+      "successMessage": "Punishment request successfully sent"
+    },
+    "remove": {
+      "title": "Remove Punishment",
+      "description": "Are you sure you want to remove the punishment with ID {{id}}?",
+      "submitButton": "Remove Punishment",
+      "successMessage": "Punishment removal request successfully sent"
+    },
+    "sort": "Scope",
+    "sortOptions": {
+      "CHARACTER": "Character",
+      "ACCOUNT": "Game Account",
+      "MASTER_ACCOUNT": "Master Account"
+    },
+    "type": "Type",
+    "typePlaceholder": "Select type",
+    "typeOptions": {
+      "BAN": "Ban",
+      "JAIL": "Jail",
+      "CHAT_BAN": "Chat Ban",
+      "PARTY_BAN": "Party Ban"
+    },
+    "affect": "Affect",
+    "affectPlaceholder": "Select affect",
+    "affectOptions": {
+      "CHARACTER": "Character",
+      "HWID": "HWID",
+      "IP": "IP",
+      "ACCOUNT": "Account",
+      "HARD": "All"
+    },
+    "time": "Time",
+    "timePlaceholder": "Enter time in minutes",
+    "date": "Date",
+    "reason": "Reason",
+    "reasonPlaceholder": "Enter reason",
+    "forever": "Forever",
+    "id": "Punishment ID",
+    "sortName": "Scope Name",
+    "punishedBy": "Punished By",
+    "historyStatus": "Status",
+    "action": "Action",
+    "actionOptions": {
+      "ADD_PUNISHMENT": "Added",
+      "REMOVE_PUNISHMENT": "Removed"
+    }
+  },
+  "mfa": {
+    "setup": {
+      "page": "2FA Setup",
+      "title": "2FA Setup",
+      "description": "Set up 2FA to enhance the security of your account.",
+      "googleAuthenticatorSetup": "Google Authenticator Setup",
+      "steps": {
+        "step1": "Install the Google Authenticator app on your phone.",
+        "step2": "Open the app and select \"Begin setup\" or \"+\".",
+        "step3": "Select \"Scan a barcode\"."
+      },
+      "scanQr": "Scan the QR Code",
+      "manualEntry": "Or enter the code manually in the app",
+      "secretKey": "Secret Key: {{secretKey}}",
+      "verificationCode": "Verification Code",
+      "successMessage": "MFA successfully configured"
+    },
+    "verify": {
+      "page": "2FA Verification",
+      "title": "2FA Verification",
+      "description": "Enter the code from your authenticator app to continue."
+    }
+  },
+  "petition": {
+    "id": "ID",
+    "page": "Petitions",
+    "title": "Petition Title",
+    "body": "Petition Description",
+    "server": "Server",
+    "status": "Status",
+    "statusPlaceholder": "Select status",
+    "likes": "Likes",
+    "author": "Author",
+    "dislikes": "Dislikes",
+    "createdAt": "Created At",
+    "placeholder": {
+      "title": "Enter petition title",
+      "body": "Describe your petition here...",
+      "server": "Select server",
+      "status": "Select status"
+    },
+    "statusOptions": {
+      "PENDING_MODERATION": "Pending Moderation",
+      "PUBLISHED": "Published",
+      "ACCEPTED": "Accepted",
+      "REJECTED": "Rejected"
+    },
+    "create": {
+      "title": "Create Petition",
+      "submitButton": "Create Petition",
+      "successMessage": "Petition successfully created"
+    },
+    "edit": {
+      "title": "Edit Petition",
+      "submitButton": "Update Petition",
+      "successMessage": "Petition successfully updated"
+    },
+    "delete": {
+      "title": "Delete Petition",
+      "description": "Are you sure you want to delete petition {{id}}? This action cannot be undone.",
+      "submitButton": "Delete Petition",
+      "successMessage": "Petition successfully deleted"
+    },
+    "view": {
+      "title": "View Petition {{id}}"
+    }
+  },
+  "auth-history": {
+    "relatedAccounts": "Related Accounts",
+    "noRelatedAccounts": "No related accounts found",
+    "uniqueIp": "Unique IP"
+  },
+  "ticket": {
+    "send": "Send",
+    "chat": {
+      "page": "Chat",
+      "open": "Open Chat"
+    },
+    "table": {
+      "page": "Tickets"
+    },
+    "messageTemplate": {
+      "page": "Message Templates",
+      "title": "Templates",
+      "name": "Name",
+      "content": "Content",
+      "search": "Search template...",
+      "empty": "No templates found",
+      "loading": "Loading templates...",
+      "useCount": "Uses",
+      "create": {
+        "title": "Create Template",
+        "action": "Create Template",
+        "description": "Fill out the form below to create a new message template.",
+        "submitButton": "Create Template",
+        "successMessage": "Message template successfully created"
+      },
+      "update": {
+        "title": "Edit Template",
+        "action": "Edit",
+        "description": "Update the form below to edit the message template.",
+        "submitButton": "Update Template",
+        "successMessage": "Message template successfully updated"
+      },
+      "delete": {
+        "title": "Delete Template",
+        "action": "Delete",
+        "description": "Are you sure you want to delete message template {{name}}? This action cannot be undone.",
+        "submitButton": "Delete Template",
+        "successMessage": "Message template successfully deleted"
+      },
+      "view": {
+        "title": "View Template",
+        "action": "View",
+        "description": "Message template details"
+      }
+    },
+    "gameAccount": {
+      "title": "Game Account"
+    },
+    "personalCabinet": {
+      "title": "Personal Cabinet"
+    },
+    "selectTicket": "Select Ticket",
+    "selectTicketFromList": "Select a ticket from the list",
+    "closed": "Ticket Closed",
+    "search": "Search...",
+    "notFound": "Ticket not found",
+    "subject": "Subject",
+    "user": "User",
+    "server": "Server",
+    "lastMessage": "Last Message",
+    "createdAt": "Created At",
+    "changePriority": "Change Priority",
+    "changeCategory": "Change Category",
+    "source": "Source",
+    "language": "Language",
+    "category": "Category",
+    "categories": "Categories",
+    "categoryPlaceholder": "Select category",
+    "attachment": "Attachment",
+    "categoryOptions": {
+      "COMMON": "No Category",
+      "PAYMENT": "Donation",
+      "LOGIN_ISSUE": "Login Issues",
+      "TECHNICAL_SUPPORT": "Technical Support",
+      "RULE_VIOLATIONS": "Rule Violations",
+      "GAMEPLAY": "Gameplay",
+      "STREAMER_SUPPORT": "Streamer Support",
+      "VOTE": "Voting Issues",
+      "SUGGESTION": "Suggestions & Ideas",
+      "RMT": "RMT",
+      "GENERAL_QUESTIONS": "General Questions"
+    },
+    "languageOptions": {
+      "ru": "Русский",
+      "en": "English",
+      "pl": "Polski",
+      "es": "Español"
+    },
+    "priority": "Priority",
+    "priorityPlaceholder": "Select priority",
+    "priorityOptions": {
+      "LOW": "Low",
+      "MEDIUM": "Medium",
+      "HIGH": "High",
+      "CRITICAL": "Critical"
+    },
+    "status": "Status",
+    "statusPlaceholder": "Select status",
+    "statusOptions": {
+      "CLOSED": "Closed",
+      "CANCELLED": "Cancelled",
+      "NEW": "New",
+      "IN_PROGRESS": "In Progress"
+    },
+    "sourceOptions": {
+      "TELEGRAM": "Telegram",
+      "L2_CMS": "Personal Cabinet",
+      "DEFAULT_NPC": "Game"
+    },
+    "editor": {
+      "placeholder": "Enter message..."
+    },
+    "close": {
+      "title": "Close Ticket",
+      "description": "Are you sure you want to close ticket \"{{subject}}\"?",
+      "button": "Close Ticket",
+      "successMessage": "Ticket successfully closed"
+    }
+  },
+  "file": {
+    "error": {
+      "loading": "File loading error"
+    }
+  },
+  "mail": {
+    "id": "Mail ID",
+    "mailsPage": "Mails",
+    "author": "Author",
+    "title": "Subject",
+    "body": "Mail Body",
+    "recipient": {
+      "recipient": "Recipient",
+      "recipientId": "Recipient ID",
+      "placeholder": "Select recipient"
+    },
+    "sender": "Sender",
+    "senderId": "Sender ID",
+    "items": "Items",
+    "itemPlaceholder": "Select item",
+    "attachments": "Attachments",
+    "expiration": "Expiration",
+    "status": "Status",
+    "statusOptions": {
+      "PENDING": "Pending",
+      "CANCELLED": "Cancelled",
+      "ACCEPTED": "Accepted",
+      "RETURNED": "Returned"
+    },
+    "actionType": "Action Type",
+    "actionTypeOptions": {
+      "SEND_MAIL": "Sent"
+    },
+    "historyStatusOptions": {
+      "SUCCESS": "Success",
+      "PENDING": "Pending",
+      "FAILURE": "Failure"
+    },
+    "send": {
+      "title": "Send Mail",
+      "action": "Send Mail",
+      "description": "Fill out the form below to send a mail to a user.",
+      "submitButton": "Send Mail",
+      "successMessage": "Mail successfully sent"
+    },
+    "sync": {
+      "title": "Sync Mails (Push)",
+      "action": "Sync",
+      "description": "Are you sure you want to sync mails with the database? The data in the core will be overwritten with the current database data.",
+      "submitButton": "Sync",
+      "successMessage": "Mails successfully synced"
+    },
+    "tabs": {
+      "mails": "Mails",
+      "presets": "Presets",
+      "sentMails": "Sent",
+      "receivedMails": "Received"
+    },
+    "preset": {
+      "preset": "Mail Preset",
+      "placeholder": "Select mail preset",
+      "name": "Preset Name",
+      "create": {
+        "title": "Create Mail Preset",
+        "action": "Create Preset",
+        "description": "Fill out the form below to create a new mail preset.",
+        "submitButton": "Create Preset",
+        "successMessage": "Mail preset successfully created"
+      },
+      "update": {
+        "title": "Update Mail Preset",
+        "action": "Edit",
+        "description": "Update the form below to edit the mail preset.",
+        "submitButton": "Update Preset",
+        "successMessage": "Mail preset successfully updated"
+      },
+      "delete": {
+        "title": "Delete Mail Preset",
+        "action": "Delete",
+        "description": "Are you sure you want to delete mail preset {{id}}? This action cannot be undone.",
+        "submitButton": "Delete Preset",
+        "successMessage": "Mail preset successfully deleted"
+      }
+    }
+  }
+}

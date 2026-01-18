@@ -1,0 +1,61 @@
+{
+  "email": {
+    "invalid": "Invalid email address",
+    "required": "Email address is required"
+  },
+  "password": {
+    "required": "Password is required",
+    "length": "Password must be at least {{min}} characters",
+    "mismatch": "Passwords do not match",
+    "uppercase": "Password must contain at least one uppercase letter",
+    "lowercase": "Password must contain at least one lowercase letter",
+    "number": "Password must contain at least one number"
+  },
+  "name": {
+    "required": "Name is required",
+    "length": "Name must be at least {{min}} characters"
+  },
+  "title": {
+    "required": "Title is required",
+    "length": "Title must be at least {{min}} characters"
+  },
+  "role": {
+    "required": "Role is required",
+    "invalid": "Invalid role"
+  },
+  "server": {
+    "SOMETHING_WENT_WRONG": "Something went wrong",
+    "NO_SERVER_RESPONSE": "No server response",
+    "INTERNAL_SERVER_ERROR": "Internal server error",
+    "TOTP_VALIDATION_FAILED": "TOTP validation failed"
+  },
+  "winnerOutcome": {
+    "required": "Select the outcome that will be the winner"
+  },
+  "char": {
+    "required": "Character is required",
+    "lock": "Select lock type",
+    "accessLevelRequired": "Select access level"
+  },
+  "gameAccount": {
+    "required": "Game account is required"
+  },
+  "number": {
+    "min": "Number must be at least {{min}}",
+    "max": "Number must be at most {{max}}",
+    "positive": "Number must be positive"
+  },
+  "item": {
+    "required": "Item is required",
+    "owner": "Owner is required"
+  },
+  "count": {
+    "required": "Count is required",
+    "min": "Count must be at least {{min}}",
+    "max": "Count must be at most {{max}}"
+  },
+  "common": {
+    "required": "Field is required",
+    "maxLength": "Maximum field length is {{max}} characters"
+  }
+}

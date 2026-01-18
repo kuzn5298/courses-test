@@ -1,0 +1,763 @@
+{
+  "save": "Зберегти",
+  "cancel": "Скасувати",
+  "edit": "Редагувати",
+  "delete": "Видалити",
+  "open": "Відкрити",
+  "confirm": "Підтвердити",
+  "close": "Закрити",
+  "copy": "Копіювати",
+  "view": "Перегляд",
+  "yes": "Так",
+  "no": "Ні",
+  "reset": "Скинути",
+  "from": "Від",
+  "to": "До",
+  "today": "Сьогодні",
+  "yesterday": "Вчора",
+  "ago": "тому",
+  "all": "Всі",
+  "createdAt": "Дата створення",
+  "updatedAt": "Дата оновлення",
+  "login": {
+    "page": "Вхід до системи",
+    "title": "Вхід в обліковий запис",
+    "description": "Введіть email та пароль для доступу до системи.",
+    "email": "Email",
+    "password": "Пароль",
+    "button": "Увійти",
+    "success": "Ви успішно увійшли в систему"
+  },
+  "changePassword": {
+    "page": "Зміна пароля",
+    "title": "Змінити пароль",
+    "description": "Введіть новий пароль для вашого облікового запису.",
+    "newPassword": "Новий пароль",
+    "confirmPassword": "Підтвердіть пароль",
+    "button": "Змінити пароль",
+    "success": "Пароль успішно змінено"
+  },
+  "logout": {
+    "button": "Вийти"
+  },
+  "theme": {
+    "title": "Тема",
+    "light": "Світла",
+    "dark": "Темна",
+    "system": "Системна",
+    "toggle": "Перемкнути тему"
+  },
+  "language": {
+    "title": "Мова",
+    "toggle": "Перемкнути мову"
+  },
+  "table": {
+    "noResults": "Немає результатів",
+    "rowPerPage": "На сторінці",
+    "pageOf": "{{currentPage}} з {{totalPages}}",
+    "nextPage": "Наступна сторінка",
+    "previousPage": "Попередня сторінка",
+    "firstPage": "Перша сторінка",
+    "lastPage": "Остання сторінка",
+    "searchPlaceholder": "Пошук...",
+    "clearFilter": "Очистити фільтр",
+    "reset": "Скинути",
+    "selected": "вибрано",
+    "all": "Всього"
+  },
+  "user": {
+    "page": "Користувачі",
+    "add": "Додати користувача",
+    "edit": "Редагувати користувача",
+    "name": "Ім'я",
+    "namePlaceholder": "Введіть ім'я",
+    "email": "Пошта",
+    "emailPlaceholder": "email@example.com",
+    "role": "Роль",
+    "rolePlaceholder": "Виберіть роль",
+    "status": "Статус",
+    "active": "Активний",
+    "inactive": "Неактивний",
+    "lastLogin": "Останній вхід",
+    "createdMessage": "Користувача успішно створено",
+    "updatedMessage": "Користувача успішно оновлено",
+    "activate": {
+      "title": "Активувати",
+      "description": "Ви впевнені, що хочете активувати користувача {{name}}?",
+      "submitButton": "Активувати",
+      "successMessage": "Користувача успішно активовано"
+    },
+    "deactivate": {
+      "title": "Деактивувати",
+      "description": "Ви впевнені, що хочете деактивувати користувача {{name}}?",
+      "submitButton": "Деактивувати",
+      "successMessage": "Користувача успішно деактивовано"
+    },
+    "resetPassword": {
+      "title": "Скинути пароль",
+      "description": "Ви впевнені, що хочете скинути пароль користувача {{name}}? Новий тимчасовий пароль буде надіслано на email користувача.",
+      "submitButton": "Скинути пароль",
+      "successMessage": "Пароль успішно скинуто"
+    },
+    "resetTotp": {
+      "title": "Скинути 2FA",
+      "description": "Ви впевнені, що хочете скинути двофакторну автентифікацію користувача {{name}}?",
+      "submitButton": "Скинути 2FA",
+      "successMessage": "Двофакторну автентифікацію успішно скинуто"
+    },
+    "roles": {
+      "ROLE_ADMIN": "Адміністратор",
+      "ROLE_SUPPORT_L1": "Служба підтримки (1 рівень)",
+      "ROLE_SUPPORT_L2": "Служба підтримки (2 рівень)",
+      "ROLE_VIEWER_L1": "Перегляд (1 рівень)",
+      "ROLE_VIEWER_L2": "Перегляд (2 рівень)"
+    }
+  },
+  "gameAccount": {
+    "gameAccount": "Ігровий обліковий запис",
+    "accountsPage": "Ігрові облікові записи",
+    "accountPage": "Деталі ігрового облікового запису",
+    "accountPageWithName": "Деталі ігрового облікового запису {{name}}",
+    "login": "Назва облікового запису",
+    "numberOfChars": "Кількість персонажів",
+    "lastAccess": "Останній вхід",
+    "lastIP": "Останній IP",
+    "mainInformation": "Основна інформація",
+    "selectGameAccount": "Виберіть ігровий обліковий запис",
+    "characters": "Персонажі",
+    "accessLevel": "Рівень доступу",
+    "prevAccount": "Попередній обліковий запис",
+    "newAccount": "Новий обліковий запис",
+    "tabs": {
+      "information": "Інформація",
+      "authorization": "Авторизація"
+    }
+  },
+  "masterAccount": {
+    "masterAccount": "Мастер-обліковий запис",
+    "page": "Мастер-облікові записи",
+    "email": "Email",
+    "numberOfAccounts": "Кількість облікових записів",
+    "gameAccounts": "Ігрові облікові записи"
+  },
+  "profile": {
+    "page": "Профіль"
+  },
+  "dashboard": {
+    "page": "Панель керування"
+  },
+  "settings": {
+    "page": "Налаштування"
+  },
+  "statistics": {
+    "page": "Статистика",
+    "chars": {
+      "page": "Персонажі"
+    },
+    "items": {
+      "page": "Предмети",
+      "generate": {
+        "action": "Згенерувати",
+        "clan": "Клан"
+      },
+      "tabs": {
+        "enchant": "Заточка",
+        "quantity": "Кількість"
+      }
+    }
+  },
+  "notFound": {
+    "page": "Сторінку не знайдено",
+    "title": "Сторінку не знайдено",
+    "description": "На жаль, запитувана сторінка не існує або була переміщена. Перевірте правильність адреси або поверніться на головну.",
+    "goHome": "На головну",
+    "back": "Назад"
+  },
+  "navigation": {
+    "game": "Сервер",
+    "app": "Застосунок",
+    "support": "Підтримка"
+  },
+  "char": {
+    "charsPage": "Персонажі",
+    "charPage": "Деталі персонажа",
+    "charPageWithName": "Деталі персонажа {{name}}",
+    "charId": "ID персонажа",
+    "char": "Персонаж",
+    "name": "Ім'я персонажа",
+    "authAt": "Дата авторизації",
+    "class": "Клас",
+    "ip": "IP",
+    "hwid": "HWID",
+    "level": "Рівень",
+    "clan": "Клан",
+    "onlineTime": "Час у грі",
+    "noblesse": "Дворянство",
+    "subclasses": "Саб-класи",
+    "detailsPage": "Деталі персонажа",
+    "lastAccess": "Останній вхід",
+    "coinsDeposited": "Виведено на персонажа",
+    "coinsDepositedShort": "Виведено",
+    "accessLevel": "Рівень доступу",
+    "accessLevelShort": "Рів. доступу",
+    "online": "В мережі",
+    "blockExp": "Блок EXP",
+    "security": "Безпека",
+    "lockIp": "Прив'язка до IP",
+    "lockHwid": "Прив'язка до HWID",
+    "lockItems": "Прив'язка предметів до HWID",
+    "tgUser": "Telegram користувач",
+    "isDeleting": "На видаленні",
+    "deleteTime": "Час видалення",
+    "tabs": {
+      "information": "Інформація",
+      "authorization": "Авторизація",
+      "items": "Предмети",
+      "logs": "Логи",
+      "gameActions": "Ігрові дії",
+      "mails": "Листи"
+    },
+    "kick": {
+      "title": "Кікнути",
+      "description": "Ви впевнені, що хочете кікнути персонажа?",
+      "submitButton": "Кікнути",
+      "successMessage": "Персонажа успішно кікнуто"
+    },
+    "transfer": {
+      "title": "Перенести",
+      "description": "Виберіть ігровий обліковий запис, на який хочете перенести персонажа.",
+      "submitButton": "Перенести",
+      "successMessage": "Персонажа успішно перенесено"
+    },
+    "unlock": {
+      "title": "Відв'язати",
+      "description": "Ви впевнені, що хочете відв'язати {{lockReason}} від {{charName}}?",
+      "submitButton": "Відв'язати",
+      "successMessage": "Персонажа успішно відв'язано",
+      "reasons": {
+        "IP": "IP",
+        "HWID": "HWID",
+        "ITEMS": "прив'язку предметів до HWID"
+      }
+    },
+    "changeAccessLevel": {
+      "action": "Змінити доступ",
+      "title": "Змінити рівень доступу",
+      "description": "Змінити рівень доступу персонажа {{charName}}. Поточний рівень: {{currentLevel}}.",
+      "newLevel": "Новий рівень доступу",
+      "selectLevel": "Виберіть рівень",
+      "submitButton": "Змінити",
+      "successMessage": "Рівень доступу успішно змінено",
+      "levelOption": "Рівень {{level}}"
+    }
+  },
+  "clan": {
+    "page": "Клани",
+    "clanPage": "Деталі клану",
+    "clanPageWithName": "Деталі клану {{name}}",
+    "clanId": "ID клану",
+    "name": "Назва клану",
+    "leader": "Лідер",
+    "level": "Рівень",
+    "membersCount": "Кількість учасників",
+    "allyId": "ID альянсу",
+    "allyName": "Назва альянсу",
+    "penalties": "Штрафи",
+    "penalty": {
+      "CHAR_PENALTY": "Штраф за кік персонажа",
+      "ALLY_PENALTY": "Штраф альянсу",
+      "DISSOLVING_PENALTY": "Видалення клану"
+    },
+    "allyPenalty": {
+      "CLAN_LEAVED": "Клан покинув альянс",
+      "DISMISS_CLAN": "Виключення клану з альянсу",
+      "CLAN_DISMISSED": "Клан виключено з альянсу",
+      "DISSOLVE_ALLY": "Клан розпустив альянс",
+      "NONE": "Немає штрафів"
+    },
+    "tabs": {
+      "information": "Основна інформація",
+      "chars": "Персонажі",
+      "items": "Предмети",
+      "stats": "Статистика"
+    },
+    "statsOption": {
+      "online": "Онлайн"
+    },
+    "report": {
+      "title": "Звіт по клану",
+      "downloadPdf": "Завантажити PDF",
+      "exporting": "Експорт...",
+      "alliance": "Альянс",
+      "onlineStats": "Статистика онлайну (Тиждень)",
+      "avgOnline": "Середній онлайн",
+      "maxOnline": "Макс. онлайн",
+      "membersCount": "Учасники ({{count}})",
+      "table": {
+        "name": "Ім'я",
+        "level": "Рівень",
+        "class": "Клас",
+        "onlineTime": "Час у грі",
+        "lastAccess": "Останній вхід"
+      },
+      "generatedOn": "Згенеровано {{date}}"
+    }
+  },
+  "combobox": {
+    "placeholder": "Виберіть...",
+    "search": "Пошук...",
+    "empty": "Немає результатів",
+    "loading": "Завантаження..."
+  },
+  "item": {
+    "item": "Предмет",
+    "page": "Предмети",
+    "itemId": "ID предмета",
+    "objectId": "ID об'єкта",
+    "name": "Назва",
+    "count": "Кількість",
+    "owner": "Власник",
+    "ownerId": "ID власника",
+    "prevOwner": "Попередній власник",
+    "newOwner": "Новий власник",
+    "attributes": "Атрибути",
+    "enchant": "Заточка",
+    "attributeOptions": {
+      "NONE": "Невідомо",
+      "FIRE": "Вогонь",
+      "WATER": "Вода",
+      "WIND": "Вітер",
+      "EARTH": "Земля",
+      "HOLY": "Святість",
+      "DARK": "Темрява"
+    },
+    "augmented": "Аугментація",
+    "ownerType": {
+      "CHAR": "Персонаж",
+      "CLAN": "Клан",
+      "SYSTEM": "Система"
+    },
+    "type": "Тип",
+    "typeText": {
+      "Weapon": "Зброя",
+      "Armor": "Броня",
+      "EtcItem": "Інше",
+      "WEAPON": "Зброя",
+      "ARMOR": "Броня",
+      "SHIELD": "Щит/Сигіл",
+      "CLOAK": "Плащ",
+      "JEWELRY": "Біжутерія",
+      "SHIRT": "Сорочка",
+      "BELT": "Пояс",
+      "BRACELET": "Браслет",
+      "TALISMAN": "Талісман"
+    },
+    "grade": "Грейд",
+    "gradeText": {
+      "NG": "NG",
+      "D": "D",
+      "C": "C",
+      "B": "B",
+      "A": "A",
+      "S": "S",
+      "S80": "S80",
+      "S84": "S84"
+    },
+    "quality": "Якість",
+    "qualityText": {
+      "RARE": "Рар"
+    },
+    "location": "Розташування",
+    "locationText": {
+      "INVENTORY": "Інвентар",
+      "WAREHOUSE": "Склад",
+      "CLANWH": "Склад клану",
+      "PAPERDOLL": "Екіпіровка",
+      "MAIL": "Пошта",
+      "PET": "Пет",
+      "PET_EQUIP": "Екіпіровка пета"
+    },
+    "transfer": {
+      "title": "Перенести",
+      "description": "Виберіть нового власника для предмета.",
+      "submitButton": "Перенести предмет",
+      "successMessage": "Предмет успішно перенесено"
+    },
+    "delete": {
+      "title": "Видалити",
+      "description": "Ви впевнені, що хочете видалити предмет?",
+      "submitButton": "Видалити",
+      "successMessage": "Предмет успішно видалено"
+    }
+  },
+  "transfer": {
+    "status": "Статус",
+    "statusOptions": {
+      "PENDING": "В очікуванні",
+      "SUCCESS": "Успішно",
+      "UNEXPECTED_ERROR": "Неочікувана помилка",
+      "ITEM_NOT_FOUND": "Предмет не знайдено",
+      "INVENTORY_FULL": "Інвентар повний",
+      "BAD_COUNT": "Невірна кількість",
+      "UNSUPPORTED_LOCATION": "Непідтр. розташування",
+      "INSUFFICIENT_FUNDS": "Недостатньо коштів"
+    },
+    "paymentStatus": "Статус оплати",
+    "paymentStatusOptions": {
+      "UNPAID": "Неоплачено",
+      "PAID": "Оплачено",
+      "REFUNDED": "Повернено",
+      "INSUFFICIENT": "Недостатньо коштів",
+      "ERROR": "Помилка",
+      "REFUND_ERROR": "Помилка повернення",
+      "FREE": "Безкоштовно"
+    },
+    "cost": "Вартість",
+    "paid": "Платне перенесення",
+    "count": "Кількість",
+    "recipientPaying": "Оплата отримувачем",
+    "date": "Дата",
+    "createdBy": "Створено користувачем",
+    "payer": "Платник",
+    "note": "Примітка"
+  },
+  "history": {
+    "page": "Історія змін",
+    "tabs": {
+      "itemsTransfer": "Перенесення предметів",
+      "charsTransfer": "Перенесення персонажів",
+      "punishment": "Покарання",
+      "mails": "Листи"
+    }
+  },
+  "punishment": {
+    "page": "Покарання",
+    "title": "Покарати",
+    "add": {
+      "title": "Додати покарання",
+      "description": "Заповніть форму нижче, щоб додати нове покарання.",
+      "submitButton": "Додати покарання",
+      "successMessage": "Запит на додавання покарання успішно надіслано"
+    },
+    "remove": {
+      "title": "Зняти покарання",
+      "description": "Ви впевнені, що хочете зняти покарання з ID {{id}}?",
+      "submitButton": "Зняти покарання",
+      "successMessage": "Запит на зняття покарання успішно надіслано"
+    },
+    "sort": "Область",
+    "sortOptions": {
+      "CHARACTER": "Персонаж",
+      "ACCOUNT": "Ігровий обліковий запис",
+      "MASTER_ACCOUNT": "Мастер-обліковий запис"
+    },
+    "type": "Тип",
+    "typePlaceholder": "Виберіть тип",
+    "typeOptions": {
+      "BAN": "Бан",
+      "JAIL": "В'язниця",
+      "CHAT_BAN": "Бан чату",
+      "PARTY_BAN": "Бан групи"
+    },
+    "affect": "Вплив",
+    "affectPlaceholder": "Виберіть вплив",
+    "affectOptions": {
+      "CHARACTER": "Персонаж",
+      "HWID": "HWID",
+      "IP": "IP",
+      "ACCOUNT": "Обліковий запис",
+      "HARD": "Все"
+    },
+    "time": "Час",
+    "timePlaceholder": "Введіть час у хвилинах",
+    "date": "Дата",
+    "reason": "Причина",
+    "reasonPlaceholder": "Введіть причину",
+    "forever": "Назавжди",
+    "id": "ID покарання",
+    "sortName": "Назва області",
+    "punishedBy": "Покарано корист.",
+    "historyStatus": "Статус",
+    "action": "Дія",
+    "actionOptions": {
+      "ADD_PUNISHMENT": "Додано",
+      "REMOVE_PUNISHMENT": "Знято"
+    }
+  },
+  "mfa": {
+    "setup": {
+      "page": "Налаштування 2FA",
+      "title": "Налаштування 2FA",
+      "description": "Налаштуйте 2FA для підвищення безпеки вашого облікового запису.",
+      "googleAuthenticatorSetup": "Налаштування Google Authenticator",
+      "steps": {
+        "step1": "Встановіть застосунок Google Authenticator на ваш телефон.",
+        "step2": "Відкрийте застосунок та виберіть \"Почати налаштування\" або \"+\".",
+        "step3": "Виберіть \"Сканувати штрих-код\"."
+      },
+      "scanQr": "Скануйте QR-код",
+      "manualEntry": "Або введіть код вручну в застосунок",
+      "secretKey": "Секретний ключ: {{secretKey}}",
+      "verificationCode": "Код верифікації",
+      "successMessage": "MFA успішно налаштовано"
+    },
+    "verify": {
+      "page": "Перевірка 2FA",
+      "title": "Перевірка 2FA",
+      "description": "Введіть код з вашого застосунку автентифікації для продовження."
+    }
+  },
+  "petition": {
+    "id": "ID",
+    "page": "Петиції",
+    "title": "Назва петиції",
+    "body": "Опис петиції",
+    "server": "Сервер",
+    "status": "Статус",
+    "statusPlaceholder": "Виберіть статус",
+    "likes": "Лайки",
+    "author": "Автор",
+    "dislikes": "Дизлайки",
+    "createdAt": "Створено",
+    "placeholder": {
+      "title": "Введіть назву петиції",
+      "body": "Опишіть вашу петицію тут...",
+      "server": "Виберіть сервер",
+      "status": "Виберіть статус"
+    },
+    "statusOptions": {
+      "PENDING_MODERATION": "Очікує модерації",
+      "PUBLISHED": "Опубліковано",
+      "ACCEPTED": "Прийнято",
+      "REJECTED": "Відхилено"
+    },
+    "create": {
+      "title": "Створити петицію",
+      "submitButton": "Створити петицію",
+      "successMessage": "Петицію успішно створено"
+    },
+    "edit": {
+      "title": "Редагувати петицію",
+      "submitButton": "Оновити петицію",
+      "successMessage": "Петицію успішно оновлено"
+    },
+    "delete": {
+      "title": "Видалити петицію",
+      "description": "Ви впевнені, що хочете видалити петицію {{id}}? Цю дію неможливо скасувати.",
+      "submitButton": "Видалити петицію",
+      "successMessage": "Петицію успішно видалено"
+    },
+    "view": {
+      "title": "Перегляд петиції {{id}}"
+    }
+  },
+  "auth-history": {
+    "relatedAccounts": "Пов'язані облікові записи",
+    "noRelatedAccounts": "Пов'язаних облікових записів не знайдено",
+    "uniqueIp": "Унікальний IP"
+  },
+  "ticket": {
+    "send": "Надіслати",
+    "chat": {
+      "page": "Чат",
+      "open": "Відкрити чат"
+    },
+    "table": {
+      "page": "Тікети"
+    },
+    "messageTemplate": {
+      "page": "Шаблони повідомлень",
+      "title": "Шаблони",
+      "name": "Назва",
+      "content": "Вміст",
+      "search": "Пошук шаблону...",
+      "empty": "Шаблони не знайдено",
+      "loading": "Завантаження шаблонів...",
+      "useCount": "Використань",
+      "create": {
+        "title": "Створити шаблон",
+        "action": "Створити шаблон",
+        "description": "Заповніть форму нижче, щоб створити новий шаблон повідомлення.",
+        "submitButton": "Створити шаблон",
+        "successMessage": "Шаблон повідомлення успішно створено"
+      },
+      "update": {
+        "title": "Редагувати шаблон",
+        "action": "Редагувати",
+        "description": "Оновіть форму нижче, щоб змінити шаблон повідомлення.",
+        "submitButton": "Оновити шаблон",
+        "successMessage": "Шаблон повідомлення успішно оновлено"
+      },
+      "delete": {
+        "title": "Видалити шаблон",
+        "action": "Видалити",
+        "description": "Ви впевнені, що хочете видалити шаблон повідомлення {{name}}? Цю дію неможливо скасувати.",
+        "submitButton": "Видалити шаблон",
+        "successMessage": "Шаблон повідомлення успішно видалено"
+      },
+      "view": {
+        "title": "Перегляд шаблону",
+        "action": "Переглянути",
+        "description": "Деталі шаблону повідомлення"
+      }
+    },
+    "gameAccount": {
+      "title": "Ігровий обліковий запис"
+    },
+    "personalCabinet": {
+      "title": "Особистий кабінет"
+    },
+    "selectTicket": "Виберіть тікет",
+    "selectTicketFromList": "Виберіть тікет зі списку",
+    "closed": "Тікет закрито",
+    "search": "Пошук...",
+    "notFound": "Тікет не знайдено",
+    "subject": "Заголовок",
+    "user": "Користувач",
+    "server": "Сервер",
+    "lastMessage": "Останнє повідомлення",
+    "createdAt": "Дата створення",
+    "changePriority": "Змінити пріоритет",
+    "changeCategory": "Змінити категорію",
+    "source": "Джерело",
+    "language": "Мова",
+    "category": "Категорія",
+    "categories": "Категорії",
+    "categoryPlaceholder": "Виберіть категорію",
+    "attachment": "Вкладення",
+    "categoryOptions": {
+      "COMMON": "Без категорії",
+      "PAYMENT": "Донат",
+      "LOGIN_ISSUE": "Проблеми зі входом",
+      "TECHNICAL_SUPPORT": "Тех. підтримка",
+      "RULE_VIOLATIONS": "Порушення правил",
+      "GAMEPLAY": "Ігровий процес",
+      "STREAMER_SUPPORT": "Підтримка стримерів",
+      "VOTE": "Проблеми з голосуванням",
+      "SUGGESTION": "Пропозиції та ідеї",
+      "RMT": "RMT",
+      "GENERAL_QUESTIONS": "Загальні питання"
+    },
+    "languageOptions": {
+      "ru": "Русский",
+      "en": "English",
+      "pl": "Polski",
+      "es": "Español"
+    },
+    "priority": "Пріоритет",
+    "priorityPlaceholder": "Виберіть пріоритет",
+    "priorityOptions": {
+      "LOW": "Низький",
+      "MEDIUM": "Середній",
+      "HIGH": "Високий",
+      "CRITICAL": "Критичний"
+    },
+    "status": "Статус",
+    "statusPlaceholder": "Виберіть статус",
+    "statusOptions": {
+      "CLOSED": "Закрито",
+      "CANCELLED": "Скасовано",
+      "NEW": "Новий",
+      "IN_PROGRESS": "В роботі"
+    },
+    "sourceOptions": {
+      "TELEGRAM": "Telegram",
+      "L2_CMS": "Особистий кабінет",
+      "DEFAULT_NPC": "Гра"
+    },
+    "editor": {
+      "placeholder": "Введіть повідомлення..."
+    },
+    "close": {
+      "title": "Закрити тікет",
+      "description": "Ви впевнені, що хочете закрити тікет «{{subject}}»?",
+      "button": "Закрити тікет",
+      "successMessage": "Тікет успішно закрито"
+    }
+  },
+  "file": {
+    "error": {
+      "loading": "Помилка завантаження файлу"
+    }
+  },
+  "mail": {
+    "id": "ID листа",
+    "mailsPage": "Листи",
+    "author": "Автор",
+    "title": "Заголовок",
+    "body": "Текст листа",
+    "recipient": {
+      "recipient": "Отримувач",
+      "recipientId": "ID отримувача",
+      "placeholder": "Виберіть отримувача"
+    },
+    "sender": "Відправник",
+    "senderId": "ID відправника",
+    "items": "Предмети",
+    "itemPlaceholder": "Виберіть предмет",
+    "attachments": "Вкладення",
+    "expiration": "Термін дії",
+    "status": "Статус",
+    "statusOptions": {
+      "PENDING": "В очікуванні",
+      "CANCELLED": "Скасовано",
+      "ACCEPTED": "Прийнято",
+      "RETURNED": "Повернено"
+    },
+    "actionType": "Тип дії",
+    "actionTypeOptions": {
+      "SEND_MAIL": "Надіслано"
+    },
+    "historyStatusOptions": {
+      "SUCCESS": "Успішно",
+      "PENDING": "В очікуванні",
+      "FAILURE": "Помилка"
+    },
+    "send": {
+      "title": "Надіслати лист",
+      "action": "Надіслати лист",
+      "description": "Заповніть форму нижче, щоб надіслати лист користувачу.",
+      "submitButton": "Надіслати лист",
+      "successMessage": "Лист успішно надіслано"
+    },
+    "sync": {
+      "title": "Синхронізувати листи (Пропихнути)",
+      "action": "Синхронізувати",
+      "description": "Ви впевнені, що хочете виконати синхронізацію листів з базою даних? Дані в ядрі будуть перезаписані актуальними з бази.",
+      "submitButton": "Синхронізувати",
+      "successMessage": "Листи успішно синхронізовано"
+    },
+    "tabs": {
+      "mails": "Листи",
+      "presets": "Пресети",
+      "sentMails": "Надіслані",
+      "receivedMails": "Отримані"
+    },
+    "preset": {
+      "preset": "Пресет пошти",
+      "placeholder": "Виберіть пресет пошти",
+      "name": "Назва пресету",
+      "create": {
+        "title": "Створити пресет пошти",
+        "action": "Створити пресет",
+        "description": "Заповніть форму нижче, щоб створити новий пресет пошти.",
+        "submitButton": "Створити пресет",
+        "successMessage": "Пресет пошти успішно створено"
+      },
+      "update": {
+        "title": "Оновити пресет пошти",
+        "action": "Редагувати",
+        "description": "Оновіть форму нижче, щоб змінити пресет пошти.",
+        "submitButton": "Оновити пресет",
+        "successMessage": "Пресет пошти успішно оновлено"
+      },
+      "delete": {
+        "title": "Видалити пресет пошти",
+        "action": "Видалити",
+        "description": "Ви впевнені, що хочете видалити пресет пошти {{id}}? Цю дію неможливо скасувати.",
+        "submitButton": "Видалити пресет",
+        "successMessage": "Пресет пошти успішно видалено"
+      }
+    }
+  }
+}

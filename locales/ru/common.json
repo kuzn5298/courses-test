@@ -1,0 +1,763 @@
+{
+  "save": "Сохранить",
+  "cancel": "Отменить",
+  "edit": "Редактировать",
+  "delete": "Удалить",
+  "open": "Открыть",
+  "confirm": "Подтвердить",
+  "close": "Закрыть",
+  "copy": "Копировать",
+  "view": "Просмотр",
+  "yes": "Да",
+  "no": "Нет",
+  "reset": "Сбросить",
+  "from": "От",
+  "to": "До",
+  "today": "Сегодня",
+  "yesterday": "Вчера",
+  "ago": "назад",
+  "all": "Все",
+  "createdAt": "Дата создания",
+  "updatedAt": "Дата обновления",
+  "login": {
+    "page": "Вход в систему",
+    "title": "Вход в аккаунт",
+    "description": "Введите email и пароль для доступа к системе.",
+    "email": "Email",
+    "password": "Пароль",
+    "button": "Войти",
+    "success": "Вы успешно вошли в систему"
+  },
+  "changePassword": {
+    "page": "Смена пароля",
+    "title": "Сменить пароль",
+    "description": "Введите новый пароль для вашего аккаунта.",
+    "newPassword": "Новый пароль",
+    "confirmPassword": "Подтвердите пароль",
+    "button": "Сменить пароль",
+    "success": "Пароль успешно изменен"
+  },
+  "logout": {
+    "button": "Выйти"
+  },
+  "theme": {
+    "title": "Тема",
+    "light": "Светлая",
+    "dark": "Темная",
+    "system": "Системная",
+    "toggle": "Переключить тему"
+  },
+  "language": {
+    "title": "Язык",
+    "toggle": "Переключить язык"
+  },
+  "table": {
+    "noResults": "Нет результатов",
+    "rowPerPage": "На странице",
+    "pageOf": "{{currentPage}} из {{totalPages}}",
+    "nextPage": "Следующая страница",
+    "previousPage": "Предыдущая страница",
+    "firstPage": "Первая страница",
+    "lastPage": "Последняя страница",
+    "searchPlaceholder": "Поиск...",
+    "clearFilter": "Очистить фильтр",
+    "reset": "Сбросить",
+    "selected": "выбрано",
+    "all": "Всего"
+  },
+  "user": {
+    "page": "Пользователи",
+    "add": "Добавить пользователя",
+    "edit": "Редактировать пользователя",
+    "name": "Имя",
+    "namePlaceholder": "Введите имя",
+    "email": "Почта",
+    "emailPlaceholder": "email@example.com",
+    "role": "Роль",
+    "rolePlaceholder": "Выберите роль",
+    "status": "Статус",
+    "active": "Активный",
+    "inactive": "Неактивный",
+    "lastLogin": "Последний вход",
+    "createdMessage": "Пользователь успешно создан",
+    "updatedMessage": "Пользователь успешно обновлен",
+    "activate": {
+      "title": "Активировать",
+      "description": "Вы уверены, что хотите активировать пользователя {{name}}?",
+      "submitButton": "Активировать",
+      "successMessage": "Пользователь успешно активирован"
+    },
+    "deactivate": {
+      "title": "Деактивировать",
+      "description": "Вы уверены, что хотите деактивировать пользователя {{name}}?",
+      "submitButton": "Деактивировать",
+      "successMessage": "Пользователь успешно деактивирован"
+    },
+    "resetPassword": {
+      "title": "Сбросить пароль",
+      "description": "Вы уверены, что хотите сбросить пароль пользователя {{name}}? Новый временный пароль будет отправлен на email пользователя.",
+      "submitButton": "Сбросить пароль",
+      "successMessage": "Пароль успешно сброшен"
+    },
+    "resetTotp": {
+      "title": "Сбросить 2FA",
+      "description": "Вы уверены, что хотите сбросить двухфакторную аутентификацию пользователя {{name}}?",
+      "submitButton": "Сбросить 2FA",
+      "successMessage": "Двухфакторная аутентификация успешно сброшена"
+    },
+    "roles": {
+      "ROLE_ADMIN": "Администратор",
+      "ROLE_SUPPORT_L1": "Служба поддержки (1 уровень)",
+      "ROLE_SUPPORT_L2": "Служба поддержки (2 уровень)",
+      "ROLE_VIEWER_L1": "Просмотр (1 уровень)",
+      "ROLE_VIEWER_L2": "Просмотр (2 уровень)"
+    }
+  },
+  "gameAccount": {
+    "gameAccount": "Игровой аккаунт",
+    "accountsPage": "Игровые аккаунты",
+    "accountPage": "Детали игрового аккаунта",
+    "accountPageWithName": "Детали игрового аккаунта {{name}}",
+    "login": "Название аккаунта",
+    "numberOfChars": "Кол-во персонажей",
+    "lastAccess": "Последний вход",
+    "lastIP": "Последний IP",
+    "mainInformation": "Основная информация",
+    "selectGameAccount": "Выберите игровой аккаунт",
+    "characters": "Персонажи",
+    "accessLevel": "Уровень доступа",
+    "prevAccount": "Предыдущий аккаунт",
+    "newAccount": "Новый аккаунт",
+    "tabs": {
+      "information": "Информация",
+      "authorization": "Авторизация"
+    }
+  },
+  "masterAccount": {
+    "masterAccount": "Мастер-аккаунт",
+    "page": "Мастер-аккаунты",
+    "email": "Email",
+    "numberOfAccounts": "Кол-во аккаунтов",
+    "gameAccounts": "Игровые аккаунты"
+  },
+  "profile": {
+    "page": "Профиль"
+  },
+  "dashboard": {
+    "page": "Панель управления"
+  },
+  "settings": {
+    "page": "Настройки"
+  },
+  "statistics": {
+    "page": "Статистика",
+    "chars": {
+      "page": "Персонажи"
+    },
+    "items": {
+      "page": "Предметы",
+      "generate": {
+        "action": "Сгенерировать",
+        "clan": "Клан"
+      },
+      "tabs": {
+        "enchant": "Заточка",
+        "quantity": "Количество"
+      }
+    }
+  },
+  "notFound": {
+    "page": "Страница не найдена",
+    "title": "Страница не найдена",
+    "description": " К сожалению, запрашиваемая страница не существует или была перемещена. Проверьте правильность адреса или вернитесь на главную.",
+    "goHome": "На главную",
+    "back": "Назад"
+  },
+  "navigation": {
+    "game": "Сервер",
+    "app": "Приложение",
+    "support": "Поддержка"
+  },
+  "char": {
+    "charsPage": "Персонажи",
+    "charPage": "Детали персонажа",
+    "charPageWithName": "Детали персонажа {{name}}",
+    "charId": "ID персонажа",
+    "char": "Персонаж",
+    "name": "Имя персонажа",
+    "authAt": "Дата авторизации",
+    "class": "Класс",
+    "ip": "IP",
+    "hwid": "HWID",
+    "level": "Уровень",
+    "clan": "Клан",
+    "onlineTime": "Время в игре",
+    "noblesse": "Дворянство",
+    "subclasses": "Саб-классы",
+    "detailsPage": "Детали персонажа",
+    "lastAccess": "Последний вход",
+    "coinsDeposited": "Выведено на персонажа",
+    "coinsDepositedShort": "Выведено",
+    "accessLevel": "Уровень доступа",
+    "accessLevelShort": "Ур. доступа",
+    "online": "В сети",
+    "blockExp": "Блок EXP",
+    "security": "Безопасность",
+    "lockIp": "Привязка к IP",
+    "lockHwid": "Привязка к HWID",
+    "lockItems": "Привязка предметов к HWID",
+    "tgUser": "Telegram пользователь",
+    "isDeleting": "На удалении",
+    "deleteTime": "Время удаления",
+    "tabs": {
+      "information": "Информация",
+      "authorization": "Авторизация",
+      "items": "Предметы",
+      "logs": "Логи",
+      "gameActions": "Игровые действия",
+      "mails": "Письма"
+    },
+    "kick": {
+      "title": "Кикнуть",
+      "description": "Вы уверены, что хотите кикнуть персонажа?",
+      "submitButton": "Кикнуть",
+      "successMessage": "Персонаж успешно кикнут"
+    },
+    "transfer": {
+      "title": "Перенести",
+      "description": "Выберите игровой аккаунт, на который хотите перенести персонажа.",
+      "submitButton": "Перенести",
+      "successMessage": "Персонаж успешно перенесен"
+    },
+    "unlock": {
+      "title": "Отвязать",
+      "description": "Вы уверены что хотите отвязать {{lockReason}} от {{charName}}?",
+      "submitButton": "Отвязать",
+      "successMessage": "Персонаж успешно отвязан",
+      "reasons": {
+        "IP": "IP",
+        "HWID": "HWID",
+        "ITEMS": "привязку предметов к HWID"
+      }
+    },
+    "changeAccessLevel": {
+      "action": "Изменить доступ",
+      "title": "Изменить уровень доступа",
+      "description": "Изменить уровень доступа персонажа {{charName}}. Текущий уровень: {{currentLevel}}.",
+      "newLevel": "Новый уровень доступа",
+      "selectLevel": "Выберите уровень",
+      "submitButton": "Изменить",
+      "successMessage": "Уровень доступа успешно изменен",
+      "levelOption": "Уровень {{level}}"
+    }
+  },
+  "clan": {
+    "page": "Кланы",
+    "clanPage": "Детали клана",
+    "clanPageWithName": "Детали клана {{name}}",
+    "clanId": "ID клана",
+    "name": "Название клана",
+    "leader": "Лидер",
+    "level": "Уровень",
+    "membersCount": "Кол-во участников",
+    "allyId": "ID альянса",
+    "allyName": "Название альянса",
+    "penalties": "Штрафы",
+    "penalty": {
+      "CHAR_PENALTY": "Штраф за кик персонажа",
+      "ALLY_PENALTY": "Штраф альянса",
+      "DISSOLVING_PENALTY": "Удаление клана"
+    },
+    "allyPenalty": {
+      "CLAN_LEAVED": "Клан покинул альянс",
+      "DISMISS_CLAN": "Исключение клана из альянса",
+      "CLAN_DISMISSED": "Клан исключен из альянса",
+      "DISSOLVE_ALLY": "Клан распустил альянс",
+      "NONE": "Нет штрафов"
+    },
+    "tabs": {
+      "information": "Основная информация",
+      "chars": "Персонажи",
+      "items": "Предметы",
+      "stats": "Статистика"
+    },
+    "statsOption": {
+      "online": "Онлайн"
+    },
+    "report": {
+      "title": "Отчёт по клану",
+      "downloadPdf": "Скачать PDF",
+      "exporting": "Экспорт...",
+      "alliance": "Альянс",
+      "onlineStats": "Статистика онлайна (Неделя)",
+      "avgOnline": "Средний онлайн",
+      "maxOnline": "Макс. онлайн",
+      "membersCount": "Участники ({{count}})",
+      "table": {
+        "name": "Имя",
+        "level": "Уровень",
+        "class": "Класс",
+        "onlineTime": "Время в игре",
+        "lastAccess": "Последний вход"
+      },
+      "generatedOn": "Сгенерирован {{date}}"
+    }
+  },
+  "combobox": {
+    "placeholder": "Выберите...",
+    "search": "Поиск...",
+    "empty": "Нет результатов",
+    "loading": "Загрузка..."
+  },
+  "item": {
+    "item": "Предмет",
+    "page": "Предметы",
+    "itemId": "ID предмета",
+    "objectId": "ID объекта",
+    "name": "Название",
+    "count": "Количество",
+    "owner": "Владелец",
+    "ownerId": "ID владельца",
+    "prevOwner": "Предыдущий владелец",
+    "newOwner": "Новый владелец",
+    "attributes": "Атрибуты",
+    "enchant": "Заточка",
+    "attributeOptions": {
+      "NONE": "Неизвестно",
+      "FIRE": "Огонь",
+      "WATER": "Вода",
+      "WIND": "Ветер",
+      "EARTH": "Земля",
+      "HOLY": "Святость",
+      "DARK": "Тьма"
+    },
+    "augmented": "Аугментация",
+    "ownerType": {
+      "CHAR": "Персонаж",
+      "CLAN": "Клан",
+      "SYSTEM": "Система"
+    },
+    "type": "Тип",
+    "typeText": {
+      "Weapon": "Оружие",
+      "Armor": "Броня",
+      "EtcItem": "Другое",
+      "WEAPON": "Оружие",
+      "ARMOR": "Броня",
+      "SHIELD": "Щит/Сигил",
+      "CLOAK": "Плащ",
+      "JEWELRY": "Бижутерия",
+      "SHIRT": "Рубашка",
+      "BELT": "Пояс",
+      "BRACELET": "Браслет",
+      "TALISMAN": "Талисман"
+    },
+    "grade": "Грейд",
+    "gradeText": {
+      "NG": "NG",
+      "D": "D",
+      "C": "C",
+      "B": "B",
+      "A": "A",
+      "S": "S",
+      "S80": "S80",
+      "S84": "S84"
+    },
+    "quality": "Качество",
+    "qualityText": {
+      "RARE": "Рар"
+    },
+    "location": "Расположение",
+    "locationText": {
+      "INVENTORY": "Инвентарь",
+      "WAREHOUSE": "Склад",
+      "CLANWH": "Склад клана",
+      "PAPERDOLL": "Экипировка",
+      "MAIL": "Почта",
+      "PET": "Питомец",
+      "PET_EQUIP": "Экипировка питомца"
+    },
+    "transfer": {
+      "title": "Перенести",
+      "description": "Выберите нового владельца для предмета.",
+      "submitButton": "Перенести предмет",
+      "successMessage": "Предмет успешно перенесен"
+    },
+    "delete": {
+      "title": "Удалить",
+      "description": "Вы уверены, что хотите удалить предмет?",
+      "submitButton": "Удалить",
+      "successMessage": "Предмет успешно удален"
+    }
+  },
+  "transfer": {
+    "status": "Статус",
+    "statusOptions": {
+      "PENDING": "В ожидании",
+      "SUCCESS": "Успешно",
+      "UNEXPECTED_ERROR": "Неожиданная ошибка",
+      "ITEM_NOT_FOUND": "Предмет не найден",
+      "INVENTORY_FULL": "Инвентарь полон",
+      "BAD_COUNT": "Неверное количество",
+      "UNSUPPORTED_LOCATION": "Непод. расположение",
+      "INSUFFICIENT_FUNDS": "Недостаточно средств"
+    },
+    "paymentStatus": "Статус оплаты",
+    "paymentStatusOptions": {
+      "UNPAID": "Неоплачен",
+      "PAID": "Оплачен",
+      "REFUNDED": "Возвращен",
+      "INSUFFICIENT": "Недостаточно средств",
+      "ERROR": "Ошибка",
+      "REFUND_ERROR": "Ошибка возврата",
+      "FREE": "Бесплатно"
+    },
+    "cost": "Стоимость",
+    "paid": "Платный перенос",
+    "count": "Количество",
+    "recipientPaying": "Оплата получателем",
+    "date": "Дата",
+    "createdBy": "Создан пользователем",
+    "payer": "Плательщик",
+    "note": "Примечание"
+  },
+  "history": {
+    "page": "История изменений",
+    "tabs": {
+      "itemsTransfer": "Перенос предметов",
+      "charsTransfer": "Перенос персонажей",
+      "punishment": "Наказания",
+      "mails": "Письма"
+    }
+  },
+  "punishment": {
+    "page": "Наказания",
+    "title": "Наказать",
+    "add": {
+      "title": "Добавить наказание",
+      "description": "Заполните форму ниже, чтобы добавить новое наказание.",
+      "submitButton": "Добавить наказание",
+      "successMessage": "Запрос на добавление наказания успешно отправлен"
+    },
+    "remove": {
+      "title": "Снять наказание",
+      "description": "Вы уверены, что хотите снять наказание с ID {{id}}?",
+      "submitButton": "Снять наказание",
+      "successMessage": "Запрос на снятие наказания успешно отправлен"
+    },
+    "sort": "Область",
+    "sortOptions": {
+      "CHARACTER": "Персонаж",
+      "ACCOUNT": "Игровой аккаунт",
+      "MASTER_ACCOUNT": "Мастер-аккаунт"
+    },
+    "type": "Тип",
+    "typePlaceholder": "Выберите тип",
+    "typeOptions": {
+      "BAN": "Бан",
+      "JAIL": "Тюрьма",
+      "CHAT_BAN": "Бан чата",
+      "PARTY_BAN": "Бан группы"
+    },
+    "affect": "Влияние",
+    "affectPlaceholder": "Выберите влияние",
+    "affectOptions": {
+      "CHARACTER": "Персонаж",
+      "HWID": "HWID",
+      "IP": "IP",
+      "ACCOUNT": "Аккаунт",
+      "HARD": "Все"
+    },
+    "time": "Время",
+    "timePlaceholder": "Введите время в минутах",
+    "date": "Дата",
+    "reason": "Причина",
+    "reasonPlaceholder": "Введите причину",
+    "forever": "Навсегда",
+    "id": "ID наказания",
+    "sortName": "Название области",
+    "punishedBy": "Наказан(а) польз.",
+    "historyStatus": "Статус",
+    "action": "Действие",
+    "actionOptions": {
+      "ADD_PUNISHMENT": "Добавлено",
+      "REMOVE_PUNISHMENT": "Снято"
+    }
+  },
+  "mfa": {
+    "setup": {
+      "page": "Настройка 2FA",
+      "title": "Настройка 2FA",
+      "description": "Настройте 2FA для повышения безопасности вашего аккаунта.",
+      "googleAuthenticatorSetup": "Настройка Google Authenticator",
+      "steps": {
+        "step1": "Установите приложение Google Authenticator на ваш телефон.",
+        "step2": "Откройте приложение и выберите \"Начать настройку\" или \"+\".",
+        "step3": "Выберите \"Сканировать штрих-код\"."
+      },
+      "scanQr": "Отсканируйте QR-код",
+      "manualEntry": "Или ввести код вручную в приложение",
+      "secretKey": "Секретный ключ: {{secretKey}}",
+      "verificationCode": "Код верификации",
+      "successMessage": "MFA успешно настроена"
+    },
+    "verify": {
+      "page": "Проверка 2FA",
+      "title": "Проверка 2FA",
+      "description": "Введите код из вашего приложения аутентификации для продолжения."
+    }
+  },
+  "petition": {
+    "id": "ID",
+    "page": "Петиции",
+    "title": "Название петиции",
+    "body": "Описание петиции",
+    "server": "Сервер",
+    "status": "Статус",
+    "statusPlaceholder": "Выберите статус",
+    "likes": "Лайки",
+    "author": "Автор",
+    "dislikes": "Дизлайки",
+    "createdAt": "Создано",
+    "placeholder": {
+      "title": "Введите название петиции",
+      "body": "Опишите вашу петицию здесь...",
+      "server": "Выберите сервер",
+      "status": "Выберите статус"
+    },
+    "statusOptions": {
+      "PENDING_MODERATION": "Ожидает модерации",
+      "PUBLISHED": "Опубликовано",
+      "ACCEPTED": "Принято",
+      "REJECTED": "Отклонено"
+    },
+    "create": {
+      "title": "Создать петицию",
+      "submitButton": "Создать петицию",
+      "successMessage": "Петиция успешно создана"
+    },
+    "edit": {
+      "title": "Редактировать петицию",
+      "submitButton": "Обновить петицию",
+      "successMessage": "Петиция успешно обновлена"
+    },
+    "delete": {
+      "title": "Удалить петицию",
+      "description": "Вы уверены, что хотите удалить петицию {{id}}? Это действие нельзя отменить.",
+      "submitButton": "Удалить петицию",
+      "successMessage": "Петиция успешно удалена"
+    },
+    "view": {
+      "title": "Просмотр петиции {{id}}"
+    }
+  },
+  "auth-history": {
+    "relatedAccounts": "Связанные аккаунты",
+    "noRelatedAccounts": "Связанных аккаунтов не найдено",
+    "uniqueIp": "Уникальный IP"
+  },
+  "ticket": {
+    "send": "Отправить",
+    "chat": {
+      "page": "Чат",
+      "open": "Открыть чат"
+    },
+    "table": {
+      "page": "Тикеты"
+    },
+    "messageTemplate": {
+      "page": "Шаблоны сообщений",
+      "title": "Шаблоны",
+      "name": "Название",
+      "content": "Содержимое",
+      "search": "Поиск шаблона...",
+      "empty": "Шаблоны не найдены",
+      "loading": "Загрузка шаблонов...",
+      "useCount": "Использований",
+      "create": {
+        "title": "Создать шаблон",
+        "action": "Создать шаблон",
+        "description": "Заполните форму ниже, чтобы создать новый шаблон сообщения.",
+        "submitButton": "Создать шаблон",
+        "successMessage": "Шаблон сообщения успешно создан"
+      },
+      "update": {
+        "title": "Редактировать шаблон",
+        "action": "Редактировать",
+        "description": "Обновите форму ниже, чтобы изменить шаблон сообщения.",
+        "submitButton": "Обновить шаблон",
+        "successMessage": "Шаблон сообщения успешно обновлен"
+      },
+      "delete": {
+        "title": "Удалить шаблон",
+        "action": "Удалить",
+        "description": "Вы уверены, что хотите удалить шаблон сообщения {{name}}? Это действие нельзя отменить.",
+        "submitButton": "Удалить шаблон",
+        "successMessage": "Шаблон сообщения успешно удален"
+      },
+      "view": {
+        "title": "Просмотр шаблона",
+        "action": "Просмотреть",
+        "description": "Детали шаблона сообщения"
+      }
+    },
+    "gameAccount": {
+      "title": "Игровой аккаунт"
+    },
+    "personalCabinet": {
+      "title": "Личный кабинет"
+    },
+    "selectTicket": "Выберите тикет",
+    "selectTicketFromList": "Выберите тикет из списка",
+    "closed": "Тикет закрыт",
+    "search": "Поиск...",
+    "notFound": "Тикет не найден",
+    "subject": "Заголовок",
+    "user": "Пользователь",
+    "server": "Сервер",
+    "lastMessage": "Последнее сообщение",
+    "createdAt": "Дата создания",
+    "changePriority": "Изменить приоритет",
+    "changeCategory": "Изменить категорию",
+    "source": "Источник",
+    "language": "Язык",
+    "category": "Категория",
+    "categories": "Категории",
+    "categoryPlaceholder": "Выберите категорию",
+    "attachment": "Вложение",
+    "categoryOptions": {
+      "COMMON": "Без категории",
+      "PAYMENT": "Донат",
+      "LOGIN_ISSUE": "Проблемы со входом",
+      "TECHNICAL_SUPPORT": "Тех. поддержка",
+      "RULE_VIOLATIONS": "Нарушение правил",
+      "GAMEPLAY": "Игровой процесс",
+      "STREAMER_SUPPORT": "Поддержка стримеров",
+      "VOTE": "Проблемы с голосованием",
+      "SUGGESTION": "Предложения и идеи",
+      "RMT": "RMT",
+      "GENERAL_QUESTIONS": "Общие вопросы"
+    },
+    "languageOptions": {
+      "ru": "Русский",
+      "en": "English",
+      "pl": "Polski",
+      "es": "Español"
+    },
+    "priority": "Приоритет",
+    "priorityPlaceholder": "Выберите приоритет",
+    "priorityOptions": {
+      "LOW": "Низкий",
+      "MEDIUM": "Средний",
+      "HIGH": "Высокий",
+      "CRITICAL": "Критический"
+    },
+    "status": "Статус",
+    "statusPlaceholder": "Выберите статус",
+    "statusOptions": {
+      "CLOSED": "Закрыт",
+      "CANCELLED": "Отменён",
+      "NEW": "Новый",
+      "IN_PROGRESS": "В работе"
+    },
+    "sourceOptions": {
+      "TELEGRAM": "Telegram",
+      "L2_CMS": "Личный кабинет",
+      "DEFAULT_NPC": "Игра"
+    },
+    "editor": {
+      "placeholder": "Введите сообщение..."
+    },
+    "close": {
+      "title": "Закрыть тикет",
+      "description": "Вы уверены, что хотите закрыть тикет «{{subject}}»?",
+      "button": "Закрыть тикет",
+      "successMessage": "Тикет успешно закрыт"
+    }
+  },
+  "file": {
+    "error": {
+      "loading": "Ошибка загрузки файла"
+    }
+  },
+  "mail": {
+    "id": "ID письма",
+    "mailsPage": "Письма",
+    "author": "Автор",
+    "title": "Заголовок",
+    "body": "Текст письма",
+    "recipient": {
+      "recipient": "Получатель",
+      "recipientId": "ID получателя",
+      "placeholder": "Выберите получателя"
+    },
+    "sender": "Отправитель",
+    "senderId": "ID отправителя",
+    "items": "Предметы",
+    "itemPlaceholder": "Выберите предмет",
+    "attachments": "Вложения",
+    "expiration": "Срок действия",
+    "status": "Статус",
+    "statusOptions": {
+      "PENDING": "В ожидании",
+      "CANCELLED": "Отменено",
+      "ACCEPTED": "Принято",
+      "RETURNED": "Возвращено"
+    },
+    "actionType": "Тип действия",
+    "actionTypeOptions": {
+      "SEND_MAIL": "Отправлено"
+    },
+    "historyStatusOptions": {
+      "SUCCESS": "Успешно",
+      "PENDING": "В ожидании",
+      "FAILURE": "Ошибка"
+    },
+    "send": {
+      "title": "Отправить письмо",
+      "action": "Отправить письмо",
+      "description": "Заполните форму ниже, чтобы отправить письмо пользователю.",
+      "submitButton": "Отправить письмо",
+      "successMessage": "Письмо успешно отправлено"
+    },
+    "sync": {
+      "title": "Синхронизировать письма (Пропихнуть)",
+      "action": "Синхронизировать",
+      "description": "Вы уверены, что хотите выполнить синхронизацию писем с базой данных? Данные в ядре будут перезаписаны актуальными из базы.",
+      "submitButton": "Синхронизировать",
+      "successMessage": "Письма успешно синхронизированы"
+    },
+    "tabs": {
+      "mails": "Письма",
+      "presets": "Пресеты",
+      "sentMails": "Отправленные",
+      "receivedMails": "Полученные"
+    },
+    "preset": {
+      "preset": "Пресет почты",
+      "placeholder": "Выберите пресет почты",
+      "name": "Название пресета",
+      "create": {
+        "title": "Создать пресет почты",
+        "action": "Создать пресет",
+        "description": "Заполните форму ниже, чтобы создать новый пресет почты.",
+        "submitButton": "Создать пресет",
+        "successMessage": "Пресет почты успешно создан"
+      },
+      "update": {
+        "title": "Обновить пресет почты",
+        "action": "Редактировать",
+        "description": "Обновите форму ниже, чтобы изменить пресет почты.",
+        "submitButton": "Обновить пресет",
+        "successMessage": "Пресет почты успешно обновлен"
+      },
+      "delete": {
+        "title": "Удалить пресет почты",
+        "action": "Удалить",
+        "description": "Вы уверены, что хотите удалить пресет почты {{id}}? Это действие нельзя отменить.",
+        "submitButton": "Удалить пресет",
+        "successMessage": "Пресет почты успешно удален"
+      }
+    }
+  }
+}
